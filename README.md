@@ -1,5 +1,5 @@
 # mave.kartikeD7
-# Hi, I'm Kartike Dhawan 👋
+# Hi, I'm Kartike Dhawan 
 
 ### B.Tech Data Science Student | Aspiring Data Scientist
 
@@ -11,13 +11,13 @@ I am passionate about programming, data analysis, and learning how technology ca
 
 ## 🚀 About Me
 
-* 🎓 B.Tech Data Science Student at Bhai Parmanand DSEU.
-* 💻 Interested in Data Science, Programming, and Machine Learning.
-* 🌱 Currently improving my technical and analytical skills.
-* 🔍 Exploring practical projects and real-world applications of data.
-* 🎯 Aspiring to build a career in Data Science and Technology.
+*  B.Tech Data Science Student at Bhai Parmanand DSEU.
+*  Interested in Data Science, Programming, and Machine Learning.
+*  Currently improving my technical and analytical skills.
+*  Exploring practical projects and real-world applications of data.
+*  Aspiring to build a career in Data Science and Technology.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Programming Languages
 
